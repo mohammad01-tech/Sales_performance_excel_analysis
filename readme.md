@@ -73,7 +73,9 @@ This project analyzes retail sales data using Excel to uncover key business insi
 - Month  
 
 ---
+
 ![Dashboard](images/102744.png)
+
 ## 🔍 Key Insights & Findings
 
 ### 💡 Product Performance
